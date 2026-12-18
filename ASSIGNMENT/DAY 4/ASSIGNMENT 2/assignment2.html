@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+</head>
+<body>
+
+    <h1>H1</h1>
+    <h2>H2</h2>
+    <h3>H3</h3>
+    <h4>H4</h4>
+    <h5>H5</h5>
+    <h6>H6</h6>
+
+    <img src="sunbeam.png" alt="Pin image"
+         width="300" height="150">
+
+    <table border="2">
+
+        <thead>
+            <tr align="center">
+                <th>id</th>
+                <th>name</th>
+                <th>price</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr align="center">
+                <td>1</td>
+                <td>bat</td>
+                <td>200</td>
+            </tr>
+
+            <tr align="center">
+                <td rowspan="2">2</td>
+                <td>ball</td>
+                <td>50</td>
+            </tr>
+
+            <tr align="center">
+                <td>book</td>
+                <td>50</td>
+            </tr>
+        </tbody>
+
+        <tfoot align="center">
+            <tr>
+                <td colspan="2">total</td>
+                <td>300</td>
+            </tr>
+        </tfoot>
+    </table>
+
+<h2>Student Registration Form</h2>
+
+    <form>
+        
+        <label>Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <select name="gender" required>
+            <option value="">Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label>
+        <textarea name="address" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <h2>Sunbeam Registration Form</h2>
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube-nocookie.com/embed/02q9aAvv1NI"
+        title="Sunbeam Registration Video"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+
+</body>
+</html>
