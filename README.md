@@ -1,6 +1,17 @@
+# Git Assignment 8
 
-# mernpython_HarshadaAwale_101216
+## Git Version Control System
 
-It is just demo file 
+Student Name: Harshada Awale
+
+Assignment: 8
+
+### Project Description
+
+This repository is created to practice Git operations like initialization, commits, branching, merging and GitHub push.
 
 
+## Technologies Used
+- Git
+- GitHub
+- HTML
